@@ -774,7 +774,7 @@
           ? 'IMPORTANT: Respond ONLY in crisp, authoritative English.'
           : 'IMPORTANT: Respond ONLY in simple, clear Hinglish (Hindi written in Roman English letters, e.g. "Bharat ki rajdhani New Delhi hai"). Do NOT reply in pure English.';
 
-        const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(state.geminiKey.trim())}`;
+        const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent?key=${encodeURIComponent(state.geminiKey.trim())}`;
         const basePayload = {
           system_instruction: {
             parts: [{
